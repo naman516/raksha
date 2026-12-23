@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#5B3FD1">
+<title>Get Raksha</title>
+<link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F5F3FC;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#16171A}
+  main{max-width:440px;margin:0 auto;padding:32px 22px 40px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:52px;height:52px;border-radius:14px}
+  .brand b{font-size:22px;font-weight:800;letter-spacing:-.02em}
+  h1{font-size:28px;font-weight:800;line-height:1.2;letter-spacing:-.02em;margin:28px 0 8px}
+  p{font-size:14px;line-height:1.5;margin:0;color:#4A4B57}
+  .btn{display:block;text-align:center;text-decoration:none;background:#5B3FD1;color:#fff;
+       font-size:16px;font-weight:600;padding:16px;border-radius:999px;margin:24px 0 10px}
+  .btn:active{opacity:.85}
+  .alt{display:block;text-align:center;font-size:13px;color:#5B3FD1;text-decoration:none;font-weight:600}
+  .meta{text-align:center;font-size:12px;color:#7A7B88;margin-top:6px}
+  .card{background:#fff;border-radius:18px;padding:18px 18px 6px;margin-top:28px}
+  .card h2{font-size:15px;font-weight:800;margin:0 0 12px}
+  ol{margin:0;padding:0;list-style:none;counter-reset:s}
+  li{counter-increment:s;position:relative;padding:0 0 14px 34px;font-size:14px;line-height:1.45;color:#2B2C35}
+  li::before{content:counter(s);position:absolute;left:0;top:-1px;width:22px;height:22px;border-radius:50%;
+             background:#ECE7FB;color:#5B3FD1;font-size:12px;font-weight:800;display:grid;place-items:center}
+  .note{font-size:12px;color:#7A7B88;margin-top:18px;text-align:center}
+  .ios{display:none;background:#fff;border-radius:18px;padding:16px;margin-top:24px;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="icon.png" alt=""><b>Raksha</b></div>
+  <h1>Help Is One Hold Away.</h1>
+  <p>Raksha alerts the people you trust, shares your trip live and checks you got home safe.</p>
+
+  <div id="android">
+    <a class="btn" href="raksha.apk" download="Raksha.apk">Download Raksha</a>
+    <a class="alt" href="raksha-older-phones.apk" download="Raksha-older-phones.apk">Older Phone? Get This Version Instead</a>
+    <div class="meta">Android 7 or newer · 42 MB · Version 1.0.0 (beta)</div>
+
+    <div class="card">
+      <h2>How To Install</h2>
+      <ol>
+        <li>Tap <b>Download Raksha</b> and wait for it to finish.</li>
+        <li>Open the downloaded file from the notification or your Downloads.</li>
+        <li>If asked, allow your browser to <b>install unknown apps</b>, then go back.</li>
+        <li>Tap <b>Install</b>. If Play Protect warns you, tap <b>More details</b> → <b>Install anyway</b>.</li>
+        <li>Open Raksha and sign in with Google.</li>
+      </ol>
+    </div>
+    <div class="note">Already have Raksha? Installing this updates it and keeps your data.</div>
+  </div>
+
+  <div class="ios" id="ios">Raksha is Android-only for now. Open this link on an Android phone to install it.</div>
+</main>
+<script>
+  if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) {
+    document.getElementById('android').style.display = 'none';
+    document.getElementById('ios').style.display = 'block';
+  }
+</script>
+</body>
+</html>
