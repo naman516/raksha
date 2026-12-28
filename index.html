@@ -29,6 +29,15 @@
   li::before{content:counter(s);position:absolute;left:0;top:-1px;width:22px;height:22px;border-radius:50%;
              background:#ECE7FB;color:#5B3FD1;font-size:12px;font-weight:800;display:grid;place-items:center}
   .note{font-size:12px;color:#7A7B88;margin-top:18px;text-align:center}
+  .pp{background:#fff;border-radius:18px;padding:18px;margin-top:14px}
+  .pp h2{font-size:15px;font-weight:800;margin:0 0 4px}
+  .pp p{font-size:13px}
+  .dlg{border:1px solid #E4DEF7;border-radius:16px;padding:14px;margin:14px 0 12px;background:#FBFAFE}
+  .dlg b{display:block;font-size:14px;margin-bottom:4px}
+  .dlg small{display:block;font-size:12px;color:#7A7B88;line-height:1.4}
+  .dlg .row{display:flex;justify-content:flex-end;gap:16px;margin-top:12px;font-size:13px;font-weight:700;color:#5B3FD1}
+  .dlg .tap{outline:2px solid #5B3FD1;outline-offset:3px;border-radius:6px;padding:0 2px}
+  .warn{font-size:12px;color:#7A7B88;margin-top:4px}
   .ios{display:none;background:#fff;border-radius:18px;padding:16px;margin-top:24px;font-size:14px}
 </style>
 </head>
@@ -49,9 +58,20 @@
         <li>Tap <b>Download Raksha</b> and wait for it to finish.</li>
         <li>Open the downloaded file from the notification or your Downloads.</li>
         <li>If asked, allow your browser to <b>install unknown apps</b>, then go back.</li>
-        <li>Tap <b>Install</b>. If Play Protect warns you, tap <b>More details</b> → <b>Install anyway</b>.</li>
+        <li>Tap <b>Install</b>. If Play Protect stops it, see below.</li>
         <li>Open Raksha and sign in with Google.</li>
       </ol>
+    </div>
+    <div class="pp">
+      <h2>Play Protect Warning?</h2>
+      <p>Raksha isn't on the Play Store yet, so Android double-checks it. No need to turn Play Protect off.</p>
+      <div class="dlg"><b>Unsafe app blocked</b><small>Play Protect doesn't recognise this app's developer.</small><div class="row"><span class="tap">More details ⌄</span><span>OK</span></div></div>
+      <ol>
+        <li>Tap <b>More details</b>.</li>
+        <li>Tap <b>Install anyway</b>.</li>
+        <li>If asked to send the app for a scan, you can tap <b>Don't send</b> or <b>Send</b>. Either is fine.</li>
+      </ol>
+      <p class="warn">Wording can differ a little between phones.</p>
     </div>
     <div class="note">Already have Raksha? Installing this updates it and keeps your data.</div>
   </div>
